@@ -1,0 +1,19 @@
+{
+  "name": "super-coyote",
+  "version": "1.0.0",
+  "description": "Super Coyote - Vehicle marketplace analysis and decision engine",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "node src/main.js",
+    "dev": "node --watch src/main.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "vehicles",
+    "marketplace",
+    "analysis",
+    "scraper"
+  ],
+  "author": "",
+  "license": "ISC"
+}
